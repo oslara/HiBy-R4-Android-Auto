@@ -17,9 +17,13 @@ project is not affiliated with HiBy, Google, Samsung, Nissan, or Magisk.
 
 ------------------------------------------------------------------------
 
+## HiBy R4 firmware 1.90 and Android Auto
+
+Android Auto Enabler 1.1 was verified on the standard HiBy R4 running firmware 1.90 (eng.HiBy.20261111.122516), Android 12 / API 31, and Magisk 30.7. Following a November 30 connection regression, wired projection was restored with Android Auto 17.5.663214-release and the runtime permissions documented in the [firmware and recovery guide](docs/FIRMWARE-1.90.md). The existing 1.80 results cover wired and wireless testing separately.
+
 ## What works
 
-Tested successfully:
+Tested successfully on firmware 1.80:
 
 -   Android Auto projection on a **HiBy R4**
 -   **Wired USB** connection
@@ -499,13 +503,15 @@ identifiers before posting logs publicly.
 
 # Project scope
 
-This project currently proves one specific result:
+The firmware 1.80 tests established the following result:
 
 > A rooted HiBy R4 running firmware 1.80 can be configured systemlessly
 > so Google's Android Auto package receives the privileged package state
 > required for native Android Auto projection, and that implementation
 > has been successfully tested in a 2023 Nissan Rogue SV over wired USB
 > and through a third-party wireless Android Auto adapter.
+
+Firmware 1.90 wired projection was verified separately. See the [firmware and recovery guide](docs/FIRMWARE-1.90.md).
 
 It does **not** claim:
 
